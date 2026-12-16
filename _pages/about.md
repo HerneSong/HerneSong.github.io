@@ -2,23 +2,40 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student at <a href='https://uic.edu/'>University of Illinois Chicago</a>
+subtitle: Ph.D. Student in Computer Science at the <a href="https://www.uic.edu/">University of Illinois Chicago</a>
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  address: >
-    <p>Picture taken at <a href='https://www.google.com/maps/place/Elliott+Bay/@47.6192214,-122.3859112,13z/data=!3m1!4b1!4m6!3m5!1s0x54904006b1d74e05:0xe0c72a39a0ca250e!8m2!3d47.6074272!4d-122.3708329!16zL20vMDFteTZ4?entry=ttu'>Elliot Bay</a>, Seattle</p>
 
-news: false  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+news: false
+latest_posts: false
+selected_papers: false
+social: true
 ---
-Hi, this is Zihe Song, a second-year PhD student at UIC CS department. I am a member of <a href='https://bdsc.lab.uic.edu/'>Big Data and Social Computing (BDSC) lab</a>, supervised by Prof. Philip Yu. My current research interests are graph learning and generative models. Before joining UIC, I obtained my bachelor's degree and master's degree at Hunan University and University of Washington, respectively.
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a fourth-year Ph.D. student in Computer Science at the University of Illinois Chicago (UIC), advised by [Prof. Philip S. Yu](https://cs.uic.edu/profiles/philip-yu/). I am a member of the [Big Data and Social Computing (BDSC) Lab](https://bdsc-uic.github.io/).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research focuses on **efficient LLM inference and agentic AI systems**. I am particularly interested in speculative decoding, speculative execution, and efficient LLM serving. My recent work explores how to reduce the end-to-end latency of LLM agents by accelerating both language model inference and tool execution.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](http://fortawesome.github.io/Font-Awesome/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+Prior to joining UIC, I received my master's degree from the University of Washington and my bachelor's degree from Hunan University.
+
+## Selected Publications
+
+For a complete list of publications, please see my [Google Scholar](https://scholar.google.com/citations?user=aRNsqWYAAAAJ).
+
+**[SPECMEM: Accelerating Agentic Tool Calling via Live Memory Management](https://arxiv.org/abs/2610.31840)**  
+**Zihe Song**, Wenting Zhao, Ye Liu, Yuanjie Zhu, Ke Xu, Shanghao Li, Philip S. Yu  
+*Findings of EACL 2027* (Accepted) · [arXiv](https://arxiv.org/abs/2610.31840)
+
+**[Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents](https://arxiv.org/abs/2612.00940)**  
+**Zihe Song**, Wenting Zhao, Ye Liu, Yuanjie Zhu, Weizhi Zhang, Liangwei Yang, Henry Peng Zou, Yibo Wang, Yuqing Liu, Ke Xu, Shanghao Li, Philip S. Yu  
+*Preprint, 2026* · [arXiv](https://arxiv.org/abs/2612.00940)
+
+**When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution**{: style="color: var(--global-theme-color)"}  
+**Zihe Song**, Wenting Zhao, Ye Liu, Liangwei Yang, Weizhi Zhang, Yuanjie Zhu, Philip S. Yu  
+*Preprint*
+
+## News
+
+- [SPECMEM](https://arxiv.org/abs/2610.31840) was accepted to *Findings of EACL 2027*.
